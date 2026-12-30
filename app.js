@@ -390,6 +390,59 @@ recLowConf:"low confidence",recTooLong:"Section too long — analysing first 120
 Object.assign(I18N["zh-Hant"],{todayGoal:"今日目標",planDone:"完成",groupSee:"睇清楚",groupHear:"聽準確",groupPlay:"彈得順",enStepsNote:"英文版提供目標同步驟摘要；詳細步驟暫以中文版為準。"});
 Object.assign(I18N["zh-Hans"],{todayGoal:"今日目标",planDone:"完成",groupSee:"看清楚",groupHear:"听准确",groupPlay:"弹得顺",enStepsNote:"英文版提供目标和步骤摘要；详细步骤暂以中文版为准。"});
 Object.assign(I18N.en,{todayGoal:"Today's goal",planDone:"Done",groupSee:"See it",groupHear:"Hear it",groupPlay:"Play it",enStepsNote:"English edition: goal and step summary below. Full detailed steps are currently in the Chinese edition."});
+
+/* v1.5.0 AI 創作三語 */
+Object.assign(I18N["zh-Hant"],{versionText:"版本 v1.5.0 · 商標未正式查冊",toolAi:"AI 創作",
+aiTitle:"AI 創作助手",aiHint:"講低心情同主題，一掣生成和弦進行、旋律、Bass 線、歌詞靈感同練習建議。冇 Key 都用到本機原創生成器。",
+aiMood:"心情／主題",aiMoodPh:"例如：雨後天晴、想念朋友、清晨跑步…",aiLevel:"程度",aiBars:"長度（小節）",
+aiGen:"✦ 生成創作靈感",aiGenLocal:"本機生成",aiGenerating:"生成緊…",aiSourceAi:"AI 草擬",aiSourceLocal:"本機原創生成（唔係 AI）",
+aiChords:"和弦進行",aiMelody:"旋律（音名 · 第幾拍）",aiBass:"Bass 線建議",aiLyrics:"歌詞靈感（原創短句）",aiTips:"練習建議",
+aiDisclaimer:"AI／本機草擬都要自己耳仔核實；原創生成唔保證唔會同已有旋律相似，公開或商用前請自行查證。",
+aiPlay:"播放伴奏＋旋律",aiToStudio:"套用到創作台",aiToLoop:"套用到伴奏 Loop",aiSaveWork:"儲存為作品",
+aiSavedWork:"已儲存為作品",aiAppliedLoop:"已套用到伴奏 Loop",aiEmpty:"未有靈感，填心情再撳生成。",
+aiKeyTitle:"AI 設定（BYOK，用你自己嘅 Key）",aiProvider:"供應商",aiCustom:"自訂 OpenAI-compatible",
+aiEndpoint:"Endpoint（例如 https://api.example.com/v1）",aiModel:"模型",aiKey:"API Key（只存呢部裝置）",
+aiKeySaved:"Key 已儲存喺裝置（遮罩顯示）",aiKeyNone:"未儲存 Key：會用本機生成器",
+aiSaveKey:"儲存 Key",aiDeleteKey:"刪除 Key",aiKeyDeleted:"Key 已刪除",aiKeyOk:"Key 已儲存，只存裝置",
+aiGuide:"點拎 Key：去供應商官網開戶口，先揀免費試用、唔綁卡嘅方案，喺 API Keys 頁建立 Key 再貼入上面。Agnes 試用價以平台為準，唔再免費就唔好用；費用由你自己戶口承擔。Key 唔會入匯出備份，亦唔好貼去聊天或公開地方。",
+aiPrivacy:(host)=>"會將你填嘅心情／主題、樂器、程度、調、BPM、風格同小節數傳去 "+host+" 生成，費用由你嘅戶口承擔。唔會傳錄音、進度或作品。繼續？",
+aiFail:"AI 連唔到（可能冇網絡、CORS 或 Key 問題），已改用本機原創生成。",
+aiCorrected:"AI 回覆有部分唔合樂理規格，已自動修正／降級。",
+lvlBeginner:"初階",lvlIntermediate:"中階",lvlAdvanced:"進階"});
+Object.assign(I18N["zh-Hans"],{versionText:"版本 v1.5.0 · 商标未正式查册",toolAi:"AI 创作",
+aiTitle:"AI 创作助手",aiHint:"说下心情和主题，一按生成和弦进行、旋律、Bass 线、歌词灵感和练习建议。没有 Key 也可用本机原创生成器。",
+aiMood:"心情／主题",aiMoodPh:"例如：雨后天晴、想念朋友、清晨跑步…",aiLevel:"程度",aiBars:"长度（小节）",
+aiGen:"✦ 生成创作灵感",aiGenLocal:"本机生成",aiGenerating:"生成中…",aiSourceAi:"AI 草拟",aiSourceLocal:"本机原创生成（不是 AI）",
+aiChords:"和弦进行",aiMelody:"旋律（音名 · 第几拍）",aiBass:"Bass 线建议",aiLyrics:"歌词灵感（原创短句）",aiTips:"练习建议",
+aiDisclaimer:"AI／本机草拟都要自己耳朵核实；原创生成不保证不会与已有旋律相似，公开或商用前请自行查证。",
+aiPlay:"播放伴奏＋旋律",aiToStudio:"套用到创作台",aiToLoop:"套用到伴奏 Loop",aiSaveWork:"储存为作品",
+aiSavedWork:"已储存为作品",aiAppliedLoop:"已套用到伴奏 Loop",aiEmpty:"未有灵感，填心情再按生成。",
+aiKeyTitle:"AI 设定（BYOK，用你自己的 Key）",aiProvider:"供应商",aiCustom:"自订 OpenAI-compatible",
+aiEndpoint:"Endpoint（例如 https://api.example.com/v1）",aiModel:"模型",aiKey:"API Key（只存这部装置）",
+aiKeySaved:"Key 已储存在装置（遮罩显示）",aiKeyNone:"未储存 Key：会用本机生成器",
+aiSaveKey:"储存 Key",aiDeleteKey:"删除 Key",aiKeyDeleted:"Key 已删除",aiKeyOk:"Key 已储存，只存装置",
+aiGuide:"怎样拿 Key：去供应商官网开账户，先选免费试用、不绑卡的方案，在 API Keys 页建立 Key 再贴入上面。Agnes 试用价以平台为准，不再免费就不要用；费用由你自己账户承担。Key 不会进入汇出备份，也不要贴到聊天或公开地方。",
+aiPrivacy:(host)=>"会将你填的心情／主题、乐器、程度、调、BPM、风格和小节数传去 "+host+" 生成，费用由你的账户承担。不会传录音、进度或作品。继续？",
+aiFail:"AI 连不到（可能没有网络、CORS 或 Key 问题），已改用本机原创生成。",
+aiCorrected:"AI 回覆有部分不合乐理规格，已自动修正／降级。",
+lvlBeginner:"初阶",lvlIntermediate:"中阶",lvlAdvanced:"进阶"});
+Object.assign(I18N.en,{versionText:"v1.5.0 · trademark not formally searched",toolAi:"AI create",
+aiTitle:"AI creation assistant",aiHint:"Describe a mood or theme and generate a chord progression, melody, bass line, lyric ideas and practice tips. Works without a key via the on-device original generator.",
+aiMood:"Mood / theme",aiMoodPh:"e.g. after the rain, missing a friend, morning run…",aiLevel:"Level",aiBars:"Length (bars)",
+aiGen:"✦ Generate idea",aiGenLocal:"Generate on device",aiGenerating:"Generating…",aiSourceAi:"AI draft",aiSourceLocal:"On-device original generation (not AI)",
+aiChords:"Chord progression",aiMelody:"Melody (note · beat)",aiBass:"Bass line idea",aiLyrics:"Lyric ideas (original lines)",aiTips:"Practice tips",
+aiDisclaimer:"Check AI / on-device drafts by ear. Original generation cannot guarantee no similarity to existing melodies — verify before publishing or commercial use.",
+aiPlay:"Play backing + melody",aiToStudio:"Apply to Studio",aiToLoop:"Apply to backing loop",aiSaveWork:"Save as work",
+aiSavedWork:"Saved as a work",aiAppliedLoop:"Applied to backing loop",aiEmpty:"No idea yet — add a mood and generate.",
+aiKeyTitle:"AI settings (BYOK — your own key)",aiProvider:"Provider",aiCustom:"Custom OpenAI-compatible",
+aiEndpoint:"Endpoint (e.g. https://api.example.com/v1)",aiModel:"Model",aiKey:"API key (stored on this device only)",
+aiKeySaved:"Key saved on device (masked)",aiKeyNone:"No key saved: on-device generator will be used",
+aiSaveKey:"Save key",aiDeleteKey:"Delete key",aiKeyDeleted:"Key deleted",aiKeyOk:"Key saved on device only",
+aiGuide:"Getting a key: sign up on the provider's official site, choose a free trial with no card first, create a key on its API Keys page and paste it above. Agnes trial pricing is per the platform — stop if it is no longer free; costs are on your account. The key is excluded from backups; never paste it in chat or public places.",
+aiPrivacy:(host)=>"Your mood/theme, instrument, level, key, BPM, style and bar count will be sent to "+host+" for generation, billed to your account. No recordings, progress or works are sent. Continue?",
+aiFail:"AI unreachable (network, CORS or key issue) — used the on-device original generator instead.",
+aiCorrected:"Parts of the AI reply did not fit the music spec and were corrected / downgraded.",
+lvlBeginner:"Beginner",lvlIntermediate:"Intermediate",lvlAdvanced:"Advanced"});
 /* ===== 課程資料（原創；標題/目標三語，步驟以繁中為主、簡中自動轉字、英文目標摘要） ===== */
 const LEVELS=[
  {id:"L0",zh:"L0 零基礎",hans:"L0 零基础",en:"L0 Absolute beginner"},
@@ -610,7 +663,7 @@ function validateWork(w){
     tab={steps,cells};
   }
   const motif=Array.isArray(w.motif)?w.motif.filter(m=>m&&Number.isInteger(m.midi)&&m.midi>=0&&m.midi<=127)
-    .map(m=>({midi:m.midi,bar:Math.max(0,Math.min(3,m.bar|0)),step:Math.max(0,Math.min(7,m.step|0))})).slice(0,64):[];
+    .map(m=>({midi:m.midi,bar:Math.max(0,Math.min(15,m.bar|0)),step:Math.max(0,Math.min(7,m.step|0))})).slice(0,64):[];
   return{id:typeof w.id==="string"&&w.id?w.id:"w"+Date.now().toString(36)+(workSeq++),
     title:typeof w.title==="string"?w.title.slice(0,80):"",
     instrument:w.instrument,
@@ -700,6 +753,165 @@ if(typeof module!=="undefined"&&module.exports){
     validateWork,parseWorksImport,transposeBars,barChordName,chordChartText,tabMidi,tabToText,
     generateMotif,motifToTab});
 }
+
+/* ===== v1.5.0 AI 創作：純邏輯（解析/驗證/降級/本機生成，唔掂 DOM） ===== */
+const AI_PROVIDERS={
+  agnes:{id:"agnes",name:"Agnes AI",endpoint:"https://apihub.agnes-ai.com/v1",model:"agnes-3.0-flash"},
+  custom:{id:"custom",name:"Custom",endpoint:"",model:""}
+};
+const CHORD_ALIASES={m:"min",min:"min",minor:"min",maj:"maj",major:"maj","":"maj","7":"7",maj7:"maj7",M7:"maj7",min7:"min7",m7:"min7",m7b5:"m7b5",dim:"dim",aug:"aug",sus2:"sus2",sus4:"sus4",add9:"add9","9":"9"};
+function parseNoteName(name){
+  if(typeof name!=="string")return null;
+  const m=name.trim().match(/^([A-Ga-g])([#b♯♭]?)(-?\d)?$/);if(!m)return null;
+  let p=NOTE_NAMES.indexOf(m[1].toUpperCase());if(p<0)return null;
+  if(m[2]==="#"||m[2]==="♯")p+=1;if(m[2]==="b"||m[2]==="♭")p-=1;
+  const oct=m[3]===undefined?4:parseInt(m[3],10);
+  return (oct+1)*12+p;
+}
+function cleanText(v,max){return typeof v==="string"?v.replace(/[\u0000-\u001f\u007f]/g," ").trim().slice(0,max||200):"";}
+function extractAiJson(text){
+  if(typeof text!=="string")return null;
+  const fenced=text.match(/```(?:json)?\s*([\s\S]*?)```/i);
+  const cand=fenced?fenced[1]:text;
+  const a=cand.indexOf("{"),b=cand.lastIndexOf("}");
+  if(a<0||b<=a)return null;
+  try{return JSON.parse(cand.slice(a,b+1));}catch(e){return null;}
+}
+function normalizeAiOpts(o){
+  o=o||{};
+  return{mood:cleanText(o.mood,120),instrument:INSTRUMENTS[o.instrument]?o.instrument:"guitar",
+    level:["beginner","intermediate","advanced"].includes(o.level)?o.level:"beginner",
+    key:Number.isInteger(o.key)?pc(o.key):0,bpm:Math.max(50,Math.min(180,Math.round(+o.bpm)||90)),
+    style:LOOP_STYLES[o.style]?o.style:"folk",bars:[4,8,12,16].includes(o.bars)?o.bars:4,
+    lang:["zh-Hant","zh-Hans","en"].includes(o.lang)?o.lang:"zh-Hant"};
+}
+const LYRIC_BANK={
+ "zh-Hant":[["晨光慢慢照入窗，琴弦輕輕響","我哋一步一步行，唔使急住趕"],["雨停咗，街燈仲未熄","心入面有首歌，慢慢唱俾你聽"],["海風吹過舊碼頭，影子拉到好長","將想念寫成旋律，陪我行落去"],["夜晚靜靜，星星眨下眼","每粒音都係約定，明天再見"]],
+ "zh-Hans":[["晨光慢慢照入窗，琴弦轻轻响","我们一步一步走，不用急着赶"],["雨停了，街灯还没熄","心里面有首歌，慢慢唱给你听"],["海风吹过旧码头，影子拉得好长","把想念写成旋律，陪我走下去"],["夜晚静静，星星眨下眼","每粒音都是约定，明天再见"]],
+ en:[["Morning light through the window, strings hum soft and low","Step by step we find the way, no need to rush or go"],["Rain has stopped, the streetlights glow","There's a song inside my heart, I'll sing it soft and slow"],["Sea breeze over the old pier, shadows stretching long","Turn the missing into melody and carry it along"],["Quiet night and blinking stars above","Every note is a promise, see you tomorrow, love"]]};
+function localGenerateIdea(rawOpts,rng){
+  const o=normalizeAiOpts(rawOpts);rng=rng||Math.random;
+  const tplId=o.style==="jazz"?"jazz251":o.style==="rock"?"folk":o.style==="funk"?"minorPop":(o.level==="advanced"?"andalusian":"pop");
+  const seq=loopChords(o.key,tplId);
+  const bars=[];for(let i=0;i<o.bars;i++){const c=seq[i%seq.length];bars.push({root:c.root,type:c.type,beats:4,name:c.name});}
+  const sug=suggestedScale(o.key,tplId);
+  const motif=[];const perBar=generateMotif(sug.root,sug.scale,rng);
+  for(let bar=0;bar<o.bars;bar++)for(const m of perBar)if(m.bar===bar%4)
+    motif.push({midi:m.midi,bar,step:m.step});
+  const melody=motif.map(m=>({midi:m.midi,note:noteName(m.midi,FLAT_KEYS.has(o.key))+(Math.floor(m.midi/12)-1),beat:m.bar*4+m.step*0.5,dur:0.5}));
+  const bassline=bars.map((b,i)=>({bar:i,beat:i*4,note:noteName(b.root,FLAT_KEYS.has(o.key))+"2",midi:36+b.root,
+    line:[noteName(b.root,FLAT_KEYS.has(o.key)),noteName(b.root+7,FLAT_KEYS.has(o.key)),noteName(b.root+12,FLAT_KEYS.has(o.key))].join(" – ")}));
+  const bank=LYRIC_BANK[o.lang]||LYRIC_BANK["zh-Hant"];
+  const lyrics=bank[Math.floor(rng()*bank.length)].slice();
+  if(o.mood)lyrics.push(o.lang==="en"?("Theme: "+o.mood):("主題："+o.mood));
+  const tips=o.lang==="en"?["Play the progression slowly at "+o.bpm+" BPM, one bar each.","Sing the melody, then find it on your instrument.","Record one take and listen back."]:
+    o.lang==="zh-Hans"?["用 "+o.bpm+" BPM 慢速弹进行，每小节一个和弦。","先唱旋律，再在乐器上找出来。","录一次，回听找卡住的位置。"]:
+    ["用 "+o.bpm+" BPM 慢速彈進行，每小節一個和弦。","先唱旋律，再喺樂器上面搵返出嚟。","錄一次，回聽邊度卡住。"];
+  return{source:"local",title:o.mood||(o.lang==="en"?"New idea":"新靈感"),key:o.key,bpm:o.bpm,style:o.style,
+    instrument:o.instrument,level:o.level,bars,melody,bassline,lyrics,tips,corrected:[]};
+}
+/* AI 回覆驗證：唔合格部分用本機降級，永遠回傳可安全套用嘅結構 */
+function sanitizeAiIdea(raw,rawOpts,rng){
+  const o=normalizeAiOpts(rawOpts);
+  const local=localGenerateIdea(o,rng);
+  if(!raw||typeof raw!=="object")return{...local,source:"local",corrected:["all"]};
+  const corrected=[];
+  let bars=null;
+  if(Array.isArray(raw.bars||raw.chords)){
+    const list=raw.bars||raw.chords;const out=[];
+    for(const b of list.slice(0,16)){
+      let root=null,type=null,beats=4;
+      if(typeof b==="string"){const mm=b.trim().match(/^([A-G][#b]?)(.*)$/);if(mm){root=pc(parseNoteName(mm[1]));type=CHORD_ALIASES[(mm[2]||"").trim()];}}
+      else if(b&&typeof b==="object"){
+        root=Number.isInteger(b.root)?pc(b.root):(typeof b.root==="string"?pc(parseNoteName(b.root)):null);
+        type=CHORD_TYPES[b.type]?b.type:CHORD_ALIASES[String(b.type||"").trim()];
+        beats=Math.max(1,Math.min(8,Math.round(+b.beats)||4));
+      }
+      if(root===null||root===undefined||!type){corrected.push("chord");continue;}
+      out.push({root,type,beats,name:chordName(root,type,FLAT_KEYS.has(o.key))});
+    }
+    if(out.length){bars=[];for(let i=0;i<o.bars;i++)bars.push({...out[i%out.length]});if(out.length!==o.bars)corrected.push("bars");}
+  }
+  if(!bars){bars=local.bars;corrected.push("chords");}
+  let melody=null;
+  if(Array.isArray(raw.melody)){
+    const out=[];const totalBeats=o.bars*4;
+    for(const n of raw.melody.slice(0,128)){
+      if(!n||typeof n!=="object")continue;
+      let midi=Number.isInteger(n.midi)?n.midi:parseNoteName(n.note||n.name||"");
+      if(midi===null||midi===undefined)continue;
+      while(midi<48)midi+=12;while(midi>84)midi-=12;
+      const beat=Math.max(0,Math.min(totalBeats-0.25,Math.round((+n.beat||0)*4)/4));
+      const dur=Math.max(0.25,Math.min(4,+n.dur||0.5));
+      out.push({midi,note:noteName(midi,FLAT_KEYS.has(o.key))+(Math.floor(midi/12)-1),beat,dur});
+    }
+    if(out.length>=2)melody=out.sort((a,b)=>a.beat-b.beat);
+  }
+  if(!melody){melody=local.melody;corrected.push("melody");}
+  const strList=(v,max,len)=>Array.isArray(v)?v.map(x=>cleanText(x,len)).filter(Boolean).slice(0,max):[];
+  const lyrics=strList(raw.lyrics,6,120);if(!lyrics.length)corrected.push("lyrics");
+  const tips=strList(raw.tips||raw.practice,6,160);if(!tips.length)corrected.push("tips");
+  let bassline=local.bassline;
+  if(Array.isArray(raw.bassline)&&raw.bassline.length){
+    const lines=raw.bassline.slice(0,o.bars).map((x,i)=>({bar:i,beat:i*4,
+      note:cleanText(typeof x==="string"?x:(x&&x.note)||"",12)||local.bassline[i].note,
+      midi:36+bars[i].root,line:cleanText(typeof x==="string"?x:(x&&(x.line||x.notes))||"",60)||local.bassline[i].line}));
+    if(lines.length)while(lines.length<o.bars)lines.push(local.bassline[lines.length]);
+    bassline=lines;
+  }
+  return{source:"ai",title:cleanText(raw.title,60)||local.title,key:o.key,bpm:o.bpm,style:o.style,
+    instrument:o.instrument,level:o.level,bars,melody,bassline,
+    lyrics:lyrics.length?lyrics:local.lyrics,tips:tips.length?tips:local.tips,corrected};
+}
+function buildAiPrompt(rawOpts){
+  const o=normalizeAiOpts(rawOpts);
+  const langName=o.lang==="en"?"English":o.lang==="zh-Hans"?"Simplified Chinese":"Traditional Chinese (Hong Kong wording)";
+  return{system:"You are a music creation assistant. Reply with ONLY one JSON object, no markdown, no explanation. "+
+    "All chords must use root note names (C, C#, Db...) and type one of: "+Object.keys(CHORD_TYPES).join(",")+". "+
+    "Melody notes must include note name with octave (e.g. E4), beat (0-based, 4 beats per bar) and dur in beats. "+
+    "Lyrics must be original lines you invent now; never quote existing songs.",
+    user:"Create an original "+o.bars+"-bar idea. Mood/theme: "+(o.mood||"gentle morning")+
+    ". Instrument: "+o.instrument+". Level: "+o.level+". Key: "+noteName(o.key)+
+    ". BPM: "+o.bpm+". Style: "+o.style+". Reply language for lyrics/tips: "+langName+
+    '. JSON shape: {"title":"...","bars":[{"root":"C","type":"maj","beats":4}],'+
+    '"melody":[{"note":"E4","beat":0,"dur":0.5}],"bassline":[{"note":"C2","line":"C - G - C"}],'+
+    '"lyrics":["line1","line2"],"tips":["tip1","tip2"]} with exactly '+o.bars+" bars."};
+}
+function ideaToWork(idea){
+  const o=normalizeAiOpts(idea);
+  const w=defaultWork(o.instrument);
+  w.title=(idea.title||"").slice(0,80);w.key=o.key;w.bpm=o.bpm;w.style=o.style;w.beats=4;
+  w.bars=idea.bars.map(b=>({root:b.root,type:b.type,beats:b.beats||4}));
+  const tuning=TUNINGS[INSTRUMENTS[o.instrument].defaultTuning].midi;
+  const steps=Math.min(128,Math.max(16,o.bars*8));
+  const cells=Array.from({length:tuning.length},()=>Array(steps).fill(null));
+  w.motif=[];
+  for(const n of idea.melody||[]){
+    const col=Math.round(n.beat*2);if(col<0||col>=steps)continue;
+    w.motif.push({midi:n.midi,bar:Math.floor(n.beat/4),step:Math.round((n.beat%4)*2)});
+    let best=null;tuning.forEach((open,s)=>{const f=n.midi-open;
+      if(f>=0&&f<=15&&(!best||f<best.fret))best={s,fret:f};});
+    if(best)cells[best.s][col]=best.fret;
+  }
+  w.tab={steps,cells};
+  w.notes=[(idea.lyrics||[]).join("\n"),(idea.tips||[]).map(x=>"• "+x).join("\n")].filter(Boolean).join("\n\n").slice(0,2000);
+  return validateWork(w)||w;
+}
+/* 匯出剔除任何 Key/秘密欄位（遞迴） */
+function stripSecrets(v){
+  if(Array.isArray(v))return v.map(stripSecrets);
+  if(v&&typeof v==="object"){const out={};
+    for(const k of Object.keys(v)){
+      if(/api[-_]?key|secret|token|password|authorization|credential/i.test(k))continue;
+      out[k]=stripSecrets(v[k]);}
+    return out;}
+  return v;
+}
+if(typeof module!=="undefined"&&module.exports){
+  Object.assign(module.exports,{AI_PROVIDERS,parseNoteName,extractAiJson,normalizeAiOpts,
+    localGenerateIdea,sanitizeAiIdea,buildAiPrompt,ideaToWork,stripSecrets});
+}
+
 
 
 /* ===== v1.4.1 錄音扒譜＋MIDI：純邏輯（可 Node 測試，唔掂 DOM） ===== */
@@ -1250,7 +1462,7 @@ let currentPage="today",currentTool="fretboard",currentLevel="L0",currentLesson=
 function gotoPage(p){if(p!=="practice"&&typeof stopLoopPlayer==="function")stopLoopPlayer();currentPage=p;$$(".page").forEach(el=>el.classList.toggle("active",el.id==="page-"+p));
   $$(".bottom-nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===p));window.scrollTo({top:0});}
 $$(".bottom-nav button").forEach(b=>b.addEventListener("click",()=>gotoPage(b.dataset.page)));
-document.addEventListener("click",e=>{const g=e.target.closest("[data-goto]");if(g){gotoPage(g.dataset.goto);if(g.dataset.tool)selectTool(g.dataset.tool);}});
+document.addEventListener("click",e=>{const g=e.target.closest("[data-goto]");if(g){gotoPage(g.dataset.goto);if(g.dataset.tool)selectTool(g.dataset.tool);if(g.dataset.card){const map={ai:"#aiCard",loop:"#loopCard",studio:"#studioCard"};const el=$(map[g.dataset.card]||"");if(el)setTimeout(()=>el.scrollIntoView({behavior:"smooth"}),60);}}});
 
 /* 設定套用 */
 function applySettings(){
@@ -1318,11 +1530,11 @@ function renderToday(){
     const k=b.dataset.plancheck,keys=state.todayChecks.keys,i=keys.indexOf(k);
     if(i>=0)keys.splice(i,1);else keys.push(k);save();renderToday();
   }));
-  const icons={tuner:"◎",metronome:"♩",fretboard:"▦",chords:"♫",identify:"?",circle:"◐",progression:"→",loop:"↻",studio:"✎"};
-  const order=["tuner","metronome","fretboard","chords","identify","circle","progression","loop","studio"];
+  const icons={tuner:"◎",metronome:"♩",fretboard:"▦",chords:"♫",identify:"?",circle:"◐",progression:"→",loop:"↻",studio:"✎",ai:"✦"};
+  const order=["ai","tuner","metronome","fretboard","chords","identify","circle","progression","loop","studio"];
   const tools=order.map(id=>toolDefs().find(x=>x.id===id)).filter(Boolean);
   $("#quickTools").innerHTML=tools.map(x=>`
-    <button class="quick-tile" type="button" data-goto="${x.page||"tools"}" ${x.page?"":`data-tool="${x.id}"`}>
+    <button class="quick-tile" type="button" data-goto="${x.page||"tools"}" ${x.page?`data-card="${x.id}"`:`data-tool="${x.id}"`}>
       <span class="quick-icon" aria-hidden="true">${icons[x.id]||"♪"}</span><span>${esc(t(x.label))}</span>
     </button>`).join("");
 }
@@ -1427,6 +1639,7 @@ function toolDefs(){return[
  {id:"tuner",label:"toolTuner",core:true,desc:{"zh-Hant":"參考音加咪高峰即時音高。","zh-Hans":"参考音加麦克风即时音高。",en:"Reference tones plus mic pitch."}},
  {id:"metronome",label:"toolMetronome",core:true,desc:{"zh-Hant":"速度、拍號、細分、Tap 測速。","zh-Hans":"速度、拍号、细分、Tap 测速。",en:"Tempo, meter, subdivisions, tap tempo."}},
  {id:"loop",label:"toolLoop",core:true,page:"practice",desc:{"zh-Hant":"鼓＋Bass＋和弦伴奏，跟住練。","zh-Hans":"鼓＋Bass＋和弦伴奏，跟着练。",en:"Drums, bass & chords to play along."}},
+ {id:"ai",label:"toolAi",core:true,page:"practice",desc:{"zh-Hant":"AI／本機生成進行、旋律同歌詞靈感。","zh-Hans":"AI／本机生成进行、旋律和歌词灵感。",en:"AI / on-device progression, melody & lyric ideas."}},
  {id:"studio",label:"toolStudio",core:true,page:"practice",desc:{"zh-Hant":"寫和弦譜、TAB 同旋律靈感。","zh-Hans":"写和弦谱、TAB 和旋律灵感。",en:"Chord charts, TAB and melody ideas."}}
 ];}
 const toolState={root:9,scale:"minorPent",tuning:null,show:"note",chordRoot:0,chordType:"maj",
@@ -1713,7 +1926,7 @@ const practice={timerMin:10,timerLeft:0,timerInt:null,earMode:"interval",earQ:nu
  fretMode:"find",fretQ:null,fretScore:0,changeA:"C",changeB:"G",changeBpm:60,cycles:0,changeInt:null,changeSide:0};
 function logPractice(minutes){const p=prog();p.minutes+=minutes;p.sessions+=1;save();renderToday();renderMe();}
 function renderPractice(){
-  renderLoop();renderStudio();renderRecord();renderTimer();renderChange();renderEar();renderFretTrain();
+  renderAi();renderLoop();renderStudio();renderRecord();renderTimer();renderChange();renderEar();renderFretTrain();
 }
 function renderTimer(){
   const mm=String(Math.floor(practice.timerLeft/60)).padStart(2,"0"),ss=String(practice.timerLeft%60).padStart(2,"0");
@@ -1857,14 +2070,160 @@ function renderFretTrain(){
 }
 
 
+
+/* ===== v1.5.0 AI 創作（練習頁，BYOK Key 只存裝置、唔入 state/匯出） ===== */
+const AI_STORE="stringpath-hk-ai-v1";
+let aiIdea=null,aiBusy=false,aiStatus="";
+const aiCfg={mood:"",level:"beginner",key:0,bpm:90,style:"folk",bars:4};
+function loadAiSettings(){try{return JSON.parse(localStorage.getItem(AI_STORE))||{};}catch(e){return{};}}
+function saveAiSettings(v){try{localStorage.setItem(AI_STORE,JSON.stringify(v));}catch(e){}}
+function aiOpts(){return{mood:aiCfg.mood,instrument:inst().id,level:aiCfg.level,key:aiCfg.key,
+  bpm:aiCfg.bpm,style:aiCfg.style,bars:aiCfg.bars,lang:lang()};}
+function renderAi(){
+  const el=$("#aiCard");if(!el)return;
+  const adv=state.settings.mode==="advanced";
+  const cfg=loadAiSettings();
+  const provider=cfg.provider==="custom"?"custom":"agnes";
+  const hasKey=!!(cfg.key&&String(cfg.key).trim());
+  const ideaHtml=aiIdea?`
+    <p><span class="pill">${aiIdea.source==="ai"?t("aiSourceAi"):t("aiSourceLocal")}</span>
+    <strong>${esc(aiIdea.title)}</strong> · ${esc(noteName(aiIdea.key))} · ${aiIdea.bpm} BPM</p>
+    <h4>${t("aiChords")}</h4>
+    <div class="kv">${aiIdea.bars.map((b,i)=>`<span class="pill">${i+1} · ${esc(b.name||chordName(b.root,b.type))}</span>`).join("")}</div>
+    <h4>${t("aiMelody")}</h4>
+    <p class="motif-notes">${aiIdea.melody.map(n=>esc(n.note)+"·"+(n.beat+1)).join("  ")}</p>
+    <h4>${t("aiBass")}</h4>
+    <div class="kv">${aiIdea.bassline.map(b=>`<span class="pill">${b.bar+1} · ${esc(b.line||b.note)}</span>`).join("")}</div>
+    <h4>${t("aiLyrics")}</h4>${aiIdea.lyrics.map(l=>`<p>${esc(l)}</p>`).join("")}
+    <h4>${t("aiTips")}</h4><ul>${aiIdea.tips.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <p class="muted">${t("aiDisclaimer")}</p>
+    <div class="controls">
+      <button class="btn primary" type="button" id="aiPlayBtn">${t("aiPlay")} ▶</button>
+      <button class="btn" type="button" id="aiStudioBtn">${t("aiToStudio")}</button>
+      <button class="btn" type="button" id="aiLoopBtn">${t("aiToLoop")}</button>
+      <button class="btn" type="button" id="aiSaveBtn">${t("aiSaveWork")}</button>
+      <button class="btn" type="button" id="aiMidiBtn">${t("exportMidi")}</button>
+    </div>`:`<p class="muted">${t("aiEmpty")}</p>`;
+  el.innerHTML=`<h3>✦ ${t("aiTitle")} · ${esc(loc(inst()))}</h3><p>${t("aiHint")}</p>
+    <div class="controls">
+      <label>${t("aiMood")}<input type="text" id="aiMood" maxlength="120" value="${esc(aiCfg.mood)}" placeholder="${esc(t("aiMoodPh"))}"></label>
+      <label>${t("aiLevel")}<select id="aiLevel">
+        ${[["beginner","lvlBeginner"],["intermediate","lvlIntermediate"],["advanced","lvlAdvanced"]].map(([v,k])=>`<option value="${v}" ${v===aiCfg.level?"selected":""}>${t(k)}</option>`).join("")}</select></label>
+      <label>${t("style")}<select id="aiStyle">${Object.entries(LOOP_STYLES).map(([k,v])=>`<option value="${k}" ${k===aiCfg.style?"selected":""}>${esc(loc(v))}</option>`).join("")}</select></label>
+      ${adv?`<label>${t("key")}<select id="aiKey">${rootOptions(aiCfg.key)}</select></label>
+      <label>${t("bpm")} <span id="aiBpmVal">${aiCfg.bpm}</span><input type="range" id="aiBpm" min="50" max="180" value="${aiCfg.bpm}" aria-label="BPM"></label>
+      <label>${t("aiBars")}<select id="aiBars">${[4,8,12,16].map(n=>`<option value="${n}" ${n===aiCfg.bars?"selected":""}>${n}</option>`).join("")}</select></label>`:""}
+    </div>
+    <div class="controls">
+      <button class="btn primary big" type="button" id="aiGenBtn" ${aiBusy?"disabled":""}>${aiBusy?t("aiGenerating"):t("aiGen")}</button>
+      <button class="btn big" type="button" id="aiLocalBtn" ${aiBusy?"disabled":""}>${t("aiGenLocal")}</button>
+    </div>
+    <p class="muted" id="aiStatus" aria-live="polite">${esc(aiStatus)}</p>
+    <div id="aiResult">${ideaHtml}</div>
+    <details class="ai-settings">
+      <summary>${t("aiKeyTitle")}</summary>
+      <p class="muted">${hasKey?t("aiKeySaved")+" ••••••••":t("aiKeyNone")}</p>
+      <div class="controls">
+        <label>${t("aiProvider")}<select id="aiProvider">
+          <option value="agnes" ${provider==="agnes"?"selected":""}>Agnes AI（agnes-3.0-flash）</option>
+          ${adv?`<option value="custom" ${provider==="custom"?"selected":""}>${t("aiCustom")}</option>`:""}
+        </select></label>
+        ${adv&&provider==="custom"?`<label>${t("aiEndpoint")}<input type="url" id="aiEndpoint" value="${esc(cfg.endpoint||"")}" placeholder="https://api.example.com/v1"></label>
+        <label>${t("aiModel")}<input type="text" id="aiModel" value="${esc(cfg.model||"")}" placeholder="model-name"></label>`:""}
+        <label>${t("aiKey")}<input type="password" id="aiKeyInput" autocomplete="off" placeholder="${hasKey?"••••••••":""}"></label>
+      </div>
+      <div class="controls">
+        <button class="btn" type="button" id="aiSaveKeyBtn">${t("aiSaveKey")}</button>
+        <button class="btn danger" type="button" id="aiDeleteKeyBtn">${t("aiDeleteKey")}</button>
+      </div>
+      <p class="muted">${t("aiGuide")}</p>
+    </details>`;
+  const mood=$("#aiMood");mood.addEventListener("input",e=>{aiCfg.mood=e.target.value;});
+  $("#aiLevel").addEventListener("change",e=>{aiCfg.level=e.target.value;});
+  $("#aiStyle").addEventListener("change",e=>{aiCfg.style=e.target.value;});
+  const k=$("#aiKey");if(k)k.addEventListener("change",e=>{aiCfg.key=+e.target.value;});
+  const bpm=$("#aiBpm");if(bpm)bpm.addEventListener("input",e=>{aiCfg.bpm=+e.target.value;$("#aiBpmVal").textContent=aiCfg.bpm;});
+  const bars=$("#aiBars");if(bars)bars.addEventListener("change",e=>{aiCfg.bars=+e.target.value;});
+  $("#aiProvider").addEventListener("change",e=>{const c=loadAiSettings();c.provider=e.target.value;saveAiSettings(c);renderAi();});
+  $("#aiSaveKeyBtn").addEventListener("click",()=>{
+    const c=loadAiSettings();c.provider=$("#aiProvider").value;
+    const ep=$("#aiEndpoint"),md=$("#aiModel");
+    if(ep)c.endpoint=ep.value.trim();if(md)c.model=md.value.trim();
+    const v=$("#aiKeyInput").value.trim();if(v)c.key=v;
+    saveAiSettings(c);aiStatus=t("aiKeyOk");renderAi();toast(t("aiKeyOk"));});
+  $("#aiDeleteKeyBtn").addEventListener("click",()=>{
+    const c=loadAiSettings();delete c.key;saveAiSettings(c);
+    aiStatus=t("aiKeyDeleted");renderAi();toast(t("aiKeyDeleted"));});
+  $("#aiLocalBtn").addEventListener("click",()=>{
+    aiIdea=localGenerateIdea(aiOpts());aiStatus=t("aiSourceLocal");renderAi();});
+  $("#aiGenBtn").addEventListener("click",generateAiIdea);
+  const play=$("#aiPlayBtn");if(play)play.addEventListener("click",playAiIdea);
+  const toStudio=$("#aiStudioBtn");if(toStudio)toStudio.addEventListener("click",()=>{
+    saveAiAsWork();renderStudio();
+    const sc=$("#studioCard");if(sc)sc.scrollIntoView({behavior:"smooth"});});
+  const saveBtn=$("#aiSaveBtn");if(saveBtn)saveBtn.addEventListener("click",()=>{
+    saveAiAsWork();renderStudio();toast(t("aiSavedWork"));});
+  const toLoop=$("#aiLoopBtn");if(toLoop)toLoop.addEventListener("click",()=>{
+    loopCfg.customBars=aiIdea.bars.map((b,i)=>({...b,roman:String(i+1),name:b.name||chordName(b.root,b.type)}));
+    loopCfg.key=aiIdea.key;loopCfg.bpm=aiIdea.bpm;loopCfg.style=aiIdea.style;loopCfg.beats=4;
+    renderLoop();toast(t("aiAppliedLoop"));
+    const lc=$("#loopCard");if(lc)lc.scrollIntoView({behavior:"smooth"});});
+  const midi=$("#aiMidiBtn");if(midi)midi.addEventListener("click",()=>{
+    downloadBytes(safeFileName(aiIdea.title||"stringpath-ai","stringpath-ai")+".mid",workToMidi(ideaToWork(aiIdea)));
+    toast(t("recMidiSaved"));});
+}
+function saveAiAsWork(){
+  ensureWorks();const w=ideaToWork(aiIdea);
+  state.works.push(w);state.activeWorkId=w.id;save();return w;
+}
+function playAiIdea(){
+  if(!aiIdea)return;audio();
+  if(loopPlayer.playing&&loopPlayer.cfg&&loopPlayer.cfg.source==="ai"){stopLoopPlayer();return;}
+  const bars=aiIdea.bars.map((b,i)=>({...b,roman:String(i+1),name:b.name||chordName(b.root,b.type)}));
+  startLoopPlayer({source:"ai",bars,bpm:aiIdea.bpm,beatsPerBar:4,styleKey:aiIdea.style,
+    countIn:false,mute2:false,loops:1,tracks:loopCfg.tracks,onBar:()=>{},onStop:()=>{}});
+  const spb=60/aiIdea.bpm;
+  aiIdea.melody.forEach(n=>pluck(n.midi,0.08+n.beat*spb,0.5,Math.max(0.4,n.dur*spb*1.6)));
+}
+async function generateAiIdea(){
+  const cfg=loadAiSettings();
+  const key=cfg.key&&String(cfg.key).trim();
+  if(!key){aiIdea=localGenerateIdea(aiOpts());aiStatus=t("aiKeyNone")+" · "+t("aiSourceLocal");renderAi();return;}
+  const provider=cfg.provider==="custom"?"custom":"agnes";
+  const endpoint=(provider==="agnes"?AI_PROVIDERS.agnes.endpoint:(cfg.endpoint||"")).replace(/\/+$/,"");
+  const model=provider==="agnes"?AI_PROVIDERS.agnes.model:(cfg.model||"");
+  if(!endpoint||!model){aiIdea=localGenerateIdea(aiOpts());aiStatus=t("aiFail");renderAi();return;}
+  let host=endpoint;try{host=new URL(endpoint).host;}catch(e){}
+  if(!confirm(t("aiPrivacy")(host)))return;
+  aiBusy=true;aiStatus=t("aiGenerating");renderAi();
+  const url=endpoint.endsWith("/chat/completions")?endpoint:endpoint+"/chat/completions";
+  const prompt=buildAiPrompt(aiOpts());
+  const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),45000);
+  try{
+    const res=await fetch(url,{method:"POST",signal:ctrl.signal,
+      headers:{"Content-Type":"application/json","Authorization":"Bearer "+key},
+      body:JSON.stringify({model,messages:[{role:"system",content:prompt.system},
+        {role:"user",content:prompt.user}],temperature:0.8,max_tokens:1400})});
+    if(!res.ok)throw new Error("http "+res.status);
+    const data=await res.json();
+    const content=data&&data.choices&&data.choices[0]&&data.choices[0].message&&data.choices[0].message.content;
+    const parsed=extractAiJson(content||"");
+    if(!parsed)throw new Error("bad json");
+    aiIdea=sanitizeAiIdea(parsed,aiOpts());
+    aiStatus=aiIdea.corrected&&aiIdea.corrected.length?t("aiCorrected"):t("aiSourceAi");
+  }catch(e){
+    aiIdea=localGenerateIdea(aiOpts());aiStatus=t("aiFail");
+  }finally{clearTimeout(timer);aiBusy=false;renderAi();}
+}
+
 /* ===== v1.2.0 伴奏 Loop（練習頁） ===== */
-const loopCfg={key:0,template:"pop",bpm:90,beats:4,style:"folk",countIn:true,mute2:false,loops:0,
+const loopCfg={customBars:null,key:0,template:"pop",bpm:90,beats:4,style:"folk",countIn:true,mute2:false,loops:0,
   tracks:{drums:{on:true,vol:0.8},bass:{on:true,vol:0.8},chord:{on:true,vol:0.7}}};
 function loopPlaying(){return loopPlayer.playing&&loopPlayer.cfg&&loopPlayer.cfg.source==="loop";}
 function renderLoop(){
   const el=$("#loopCard");if(!el)return;
   const adv=state.settings.mode==="advanced";
-  const chords=loopChords(loopCfg.key,loopCfg.template);
+  const chords=loopCfg.customBars||loopChords(loopCfg.key,loopCfg.template);
   const sug=suggestedScale(loopCfg.key,loopCfg.template);
   const trackRow=(id,label)=>`<div class="track-row">
       <label class="switch"><input type="checkbox" data-track="${id}" ${loopCfg.tracks[id].on?"checked":""}>${label}</label>
@@ -1895,8 +2254,8 @@ function renderLoop(){
       <button class="btn" type="button" id="loopMidiBtn">${t("exportMidi")}</button>
     </div>`;
   const restart=()=>{if(loopPlaying())stopLoopPlayer();renderLoop();};
-  $("#loopTemplate").addEventListener("change",e=>{loopCfg.template=e.target.value;restart();});
-  $("#loopKey").addEventListener("change",e=>{loopCfg.key=+e.target.value;restart();});
+  $("#loopTemplate").addEventListener("change",e=>{loopCfg.template=e.target.value;loopCfg.customBars=null;restart();});
+  $("#loopKey").addEventListener("change",e=>{loopCfg.key=+e.target.value;loopCfg.customBars=null;restart();});
   $("#loopStyle").addEventListener("change",e=>{loopCfg.style=e.target.value;restart();});
   $("#loopBpm").addEventListener("input",e=>{loopCfg.bpm=+e.target.value;$("#loopBpmVal").textContent=loopCfg.bpm;
     if(loopPlayer.cfg)loopPlayer.cfg.bpm=loopCfg.bpm;});
@@ -1913,12 +2272,14 @@ function renderLoop(){
     renderLoop();toast(t("muteMine"));});
   $("#loopMidiBtn").addEventListener("click",()=>{
     downloadBytes(safeFileName("stringpath-loop-"+loopCfg.template,"stringpath-loop")+".mid",
-      loopToMidi(loopCfg.key,loopCfg.template,loopCfg.bpm,loopCfg.beats,loopCfg.style));
+      loopCfg.customBars?buildMidi({title:"StringPath AI loop",bpm:loopCfg.bpm,beats:loopCfg.beats,
+        tracks:barsToMidiTracks(loopCfg.customBars,loopCfg.style)})
+        :loopToMidi(loopCfg.key,loopCfg.template,loopCfg.bpm,loopCfg.beats,loopCfg.style));
     toast(t("recMidiSaved"));});
   $("#loopPlayBtn").addEventListener("click",()=>{
     if(loopPlaying()){stopLoopPlayer();renderLoop();return;}
     audio();
-    startLoopPlayer({source:"loop",bars:loopChords(loopCfg.key,loopCfg.template),
+    startLoopPlayer({source:"loop",bars:loopCfg.customBars||loopChords(loopCfg.key,loopCfg.template),
       bpm:loopCfg.bpm,beatsPerBar:loopCfg.beats,styleKey:loopCfg.style,
       countIn:loopCfg.countIn,mute2:loopCfg.mute2,loops:loopCfg.loops,tracks:loopCfg.tracks,
       onBar:info=>{
@@ -2546,7 +2907,7 @@ function renderMe(){
       <button class="btn danger" type="button" id="resetBtn">${t("resetBtn")}</button>
     </div><p class="muted" id="dataMsg" aria-live="polite"></p>`;
   $("#exportBtn").addEventListener("click",()=>{
-    const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"});
+    const blob=new Blob([JSON.stringify(stripSecrets(state),null,2)],{type:"application/json"});
     const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="stringpath-hk-backup.json";a.click();
     setTimeout(()=>URL.revokeObjectURL(a.href),2000);toast(t("saved"));
   });

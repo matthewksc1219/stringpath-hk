@@ -132,10 +132,15 @@ async function main(){
               await click(`#toolTabs [data-tool="${tool}"]`);
               await audit(tag+" tool:"+tool);
             }
-            await click('.bottom-nav [data-page="practice"]');await audit(tag+" practice");
+            await click('.bottom-nav [data-page="practice"]');
+            await click('#aiLocalBtn');
+            await evl(`(()=>{const d=document.querySelector('.ai-settings');if(d)d.open=true;})()`);
+            await audit(tag+" practice+ai-result+keysettings");
             await click('.bottom-nav [data-page="me"]');await audit(tag+" me");
             if(scheme==="dark"&&lang==="zh-Hant"&&mode==="advanced"&&font==="xlarge"){
               await click('.bottom-nav [data-page="practice"]');
+              await evl(`document.querySelector('#aiCard').scrollIntoView({behavior:'instant'})`);
+              await sleep(250);await shot("mobile390-ai-dark-xlarge.png");
               await evl(`document.querySelector('#loopCard').scrollIntoView({behavior:'instant'})`);
               await sleep(250);await shot("mobile390-loop-dark-xlarge.png");
               await evl(`window.scrollTo(0,0)`);await sleep(150);

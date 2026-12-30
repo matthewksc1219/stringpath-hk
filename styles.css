@@ -420,3 +420,11 @@ table.fret{min-width:760px}
   .chip-btn{font-size:1rem;max-width:92px}
   #langSel{font-size:1rem;max-width:80px}
 }
+
+/* v1.5.0 AI 創作 */
+.ai-card{border-top:6px solid var(--gold,#d99a2b)}
+.ai-settings{margin-top:1rem;border:1px solid var(--border,#d8c9ae);border-radius:14px;padding:.8rem 1rem;min-width:0}
+.ai-settings summary{cursor:pointer;font-weight:700;overflow-wrap:anywhere}
+.controls input[type="text"],.controls input[type="password"],.controls input[type="url"]{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#aiResult h4{margin:.9rem 0 .3rem}
+#aiResult ul{margin:.2rem 0;padding-left:1.2rem}
