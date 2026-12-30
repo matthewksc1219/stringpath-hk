@@ -314,3 +314,109 @@ main{padding-top:14px}
 }
 .progress-line .progress-bar{background:rgba(255,248,236,.38);border:1px solid rgba(255,248,236,.5)}
 @media (max-width:560px){.level-tabs button{min-width:55px}.level-tabs .node{width:42px;height:42px}.level-tabs .node-label{font-size:.78rem}.level-tabs::before{top:31px}}
+
+/* ===== v1.4.1 溢出根源修復（iPhone Safari 特大字體實測） =====
+   根源：grid/flex 子項預設 min-width:auto，Safari 會用內部內容
+   （TAB min-width:640、select 本徵寬、range 固定寬）撐爆欄寬，
+   成張卡爆出右邊。唔用 overflow-x:hidden 遮，逐層俾子項可收縮。 */
+main,.page,.hero,.card,.plan-list,.lesson-list,.grid{min-width:0;max-width:100%}
+.grid>*{min-width:0}
+.grid.cards{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+img,svg,canvas,video{max-width:100%}
+h1,h2,h3,h4,p,label,button,.pill,.lede,.muted{overflow-wrap:break-word}
+.card h3,.big-display,.motif-notes,.lesson h3{overflow-wrap:anywhere}
+/* 頂欄：品牌可收縮換行，語言/模式掣唔遮名 */
+.topbar{min-width:0}
+.brand{flex:1 1 auto}
+.brand>div{min-width:0}
+.brand strong{white-space:normal;line-height:1.15;overflow-wrap:break-word}
+.top-actions{flex:0 1 auto;min-width:0}
+#langSel{max-width:104px;min-width:0}
+.chip-btn{white-space:normal;line-height:1.15;text-align:center}
+@media (max-width:560px){
+  .brand{gap:7px}
+  .brand strong{font-size:.9rem}
+  .top-actions{gap:6px}
+  #langSel{max-width:82px;padding:8px 2px}
+  .chip-btn{max-width:96px;padding:8px 8px}
+}
+/* 控制列：label 可收縮，select/input/range 跟欄寬，唔用固定最小寬撐爆 */
+.controls{max-width:100%}
+.controls>*{min-width:0;max-width:100%}
+.controls label{flex:1 1 150px;min-width:0}
+.controls select,.controls input[type=number],.controls input[type=text],
+.controls input[type=range]{width:100%;min-width:0;max-width:100%}
+.controls .grow{flex:1 1 180px;min-width:0}
+select,input,textarea{max-width:100%;min-width:0}
+input[type=range]{width:100%;min-width:0}
+.vol-label{flex:1 1 190px;min-width:0}
+.vol-label input[type=range]{flex:1 1 auto;width:auto;min-width:0}
+.switch{min-width:0;flex-wrap:wrap}
+.switch input{flex:none}
+.track-row>*{min-width:0;max-width:100%}
+.bar-row>*{min-width:0;max-width:100%}
+.bar-row select{flex:1 1 118px;min-width:0}
+.bar-row input{flex:1 1 120px;min-width:0}
+.notes-label{min-width:0}
+.notes-label textarea{width:100%;min-width:0}
+.kv .pill{max-width:100%}
+.seg button,.quiz-opts button,.fret-pad .btn{max-width:100%;white-space:normal}
+.loop-now>*{min-width:0;max-width:100%}
+.saved-list>*,.note-list>*{min-width:0;max-width:100%}
+/* 本身橫捲區：明確容器內捲，唔爆頁 */
+.fret-wrap,.tab-wrap,.tool-tabs{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.fret{min-width:760px}
+.tab-system{min-width:640px}
+/* 首屏/課程/工具格：全部 minmax(0,1fr) */
+.hero-top{grid-template-columns:minmax(0,1fr) 128px}
+.hero-copy,.hero-art{min-width:0}
+.hero-art svg{max-width:100%;height:auto}
+.inst-switch{grid-template-columns:repeat(3,minmax(0,1fr))}
+.inst-switch button{min-width:0;overflow-wrap:anywhere;line-height:1.15}
+.hero-cta{grid-template-columns:minmax(0,1fr) auto}
+.hero-cta .btn{min-width:0;white-space:normal}
+.stat-line span{min-width:0}
+.plan-row{grid-template-columns:52px minmax(0,1fr) 24px}
+.plan-main{min-width:0}
+.quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.quick-tile{min-width:0;overflow-wrap:anywhere;line-height:1.2}
+.level-tabs{max-width:100%}
+.level-tabs button{flex:1 1 0;min-width:0}
+.level-tabs .node-label{overflow-wrap:anywhere;hyphens:auto;max-width:100%}
+.lesson>*{min-width:0}
+.lesson .tick{flex:none}
+.id-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.id-grid label{min-width:0}
+.id-grid select{width:100%;min-width:0}
+.circle{width:min(300px,100%);height:auto;aspect-ratio:1}
+.diagram{max-width:100%;min-width:0}
+.chord-diagrams>*{min-width:0;max-width:100%}
+.circle-wrap>*{min-width:0;max-width:100%}
+.bottom-nav{grid-template-columns:repeat(5,minmax(0,1fr))}
+.bottom-nav button{min-width:0;padding:4px 2px}
+.bottom-nav button span{max-width:100%;overflow-wrap:anywhere;line-height:1.15;text-align:center}
+.toast{max-width:calc(100vw - 32px)}
+.waveform{max-width:100%}
+@media (max-width:560px){
+  .grid.two{grid-template-columns:minmax(0,1fr)}
+  .hero-top{grid-template-columns:minmax(0,1fr) 104px}
+  .hero-cta{grid-template-columns:minmax(0,1fr)}
+  .id-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .circle{width:min(280px,100%)}
+  .level-tabs button{min-width:0}
+  .card{padding:16px 14px}
+  main{padding-left:12px;padding-right:12px}
+}
+@media (min-width:900px){
+  .hero-top{grid-template-columns:minmax(0,1fr) 170px}
+  .quick-grid{grid-template-columns:repeat(9,minmax(0,1fr))}
+  .bottom-nav{width:min(520px,calc(100vw - 48px))}
+}
+/* range/select 預設 margin 會令 label scrollWidth 多 2px，一併清走 */
+.controls select,.controls input,.bar-row select,.bar-row input,.vol-label input{margin:0}
+@media (max-width:560px){
+  .brand strong{font-size:.8rem}
+  .chip-btn{font-size:1rem;max-width:92px}
+  #langSel{font-size:1rem;max-width:80px}
+}
