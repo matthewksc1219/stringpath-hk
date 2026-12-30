@@ -318,8 +318,8 @@ playWork:"Play work",stopAll:"Stop",generalLoopHint:"Simple mode: pick a templat
 
 
 
-/* v1.3.1 新增三語標籤 */
-Object.assign(I18N["zh-Hant"],{versionText:"版本 v1.3.1 · 商標未正式查冊",
+/* v1.3.2 新增三語標籤 */
+Object.assign(I18N["zh-Hant"],{versionText:"版本 v1.3.2 · 商標未正式查冊",
 privacyText:"冇廣告、冇追蹤、唔使開戶口。進度、作品同你主動儲存嘅錄音只存喺呢部裝置，唔會上傳；調音同扒譜分析只喺本機進行。首次開啟需要網絡載入，之後基本功能可離線使用。",
 recTitle:"錄音慢速扒譜",recHint:"錄低自己彈，或者匯入自己嘅音檔，慢速重聽、A-B 循環段落。錄音只存喺呢部裝置，唔上傳。",
 recStart:"● 開始錄音",recStop:"■ 停止錄音",recImport:"匯入音檔",recDelete:"刪除呢段",
@@ -341,7 +341,7 @@ recSaveOk:"錄音已儲存喺裝置",recSaveFail:"儲存唔到：裝置空間可
 recLoad:"載入",recRemove:"刪除",recEmptyList:"未有已儲存錄音。",
 recMetro:"節拍器疊加",recConfidence:"信心",recStartSec:"開始",recDurSec:"長度",
 recLowConf:"信心低",recTooLong:"段落太長，只分析頭 120 秒。"});
-Object.assign(I18N["zh-Hans"],{versionText:"版本 v1.3.1 · 商标未正式查册",
+Object.assign(I18N["zh-Hans"],{versionText:"版本 v1.3.2 · 商标未正式查册",
 privacyText:"没有广告、没有追踪、不用开账户。进度、作品和你主动储存的录音只存在这部装置，不会上传；调音和扒谱分析只在本机进行。首次开启需要网络载入，之后基本功能可离线使用。",
 recTitle:"录音慢速扒谱",recHint:"录下自己弹，或者汇入自己的音档，慢速重听、A-B 循环段落。录音只存在这部装置，不上传。",
 recStart:"● 开始录音",recStop:"■ 停止录音",recImport:"汇入音档",recDelete:"删除这段",
@@ -363,7 +363,7 @@ recSaveOk:"录音已储存在装置",recSaveFail:"储存不到：装置空间可
 recLoad:"载入",recRemove:"删除",recEmptyList:"未有已储存录音。",
 recMetro:"节拍器叠加",recConfidence:"信心",recStartSec:"开始",recDurSec:"长度",
 recLowConf:"信心低",recTooLong:"段落太长，只分析头 120 秒。"});
-Object.assign(I18N.en,{versionText:"v1.3.1 · trademark not formally searched",
+Object.assign(I18N.en,{versionText:"v1.3.2 · trademark not formally searched",
 privacyText:"No ads, no tracking, no account. Progress, works and recordings you choose to save stay on this device and are never uploaded; tuning and transcription analysis run locally. First open needs network; basic features then work offline.",
 recTitle:"Record & slow-down transcription",recHint:"Record yourself or import your own audio file, then replay slowly with A-B looping. Recordings stay on this device only.",
 recStart:"● Start recording",recStop:"■ Stop recording",recImport:"Import audio",recDelete:"Delete this clip",
@@ -698,7 +698,7 @@ if(typeof module!=="undefined"&&module.exports){
 }
 
 
-/* ===== v1.3.1 錄音扒譜＋MIDI：純邏輯（可 Node 測試，唔掂 DOM） ===== */
+/* ===== v1.3.2 錄音扒譜＋MIDI：純邏輯（可 Node 測試，唔掂 DOM） ===== */
 /* FFT 自相關音高偵測：調音器同扒譜共用。回傳 {freq,confidence,rms} 或 null */
 function fftInPlace(re,im){
   const n=re.length;
@@ -1062,15 +1062,15 @@ const loc=(obj)=>obj[lang()==="zh-Hans"?"hans":lang()==="en"?"en":"zh"]||obj.zh;
 function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.remove("hidden");clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.add("hidden"),2600);}
 
 /* 音訊：用戶手勢先建立/恢復 AudioContext（iOS） */
-let AC=null,unlockEl=null;
+let AC=null,unlockEl=null,unlocking=false;
 function audio(){try{if(navigator.audioSession)navigator.audioSession.type="playback";}catch(e){}
   if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();
-  if(AC.state!=="running")AC.resume();return AC;}
-async function unlockAudio(){try{if(navigator.audioSession)navigator.audioSession.type="playback";}catch(e){}
+  if(AC.state!=="running"){AC.resume();if(!unlocking)unlockAudio();}return AC;}
+async function unlockAudio(){if(unlocking)return AC;unlocking=true;try{if(navigator.audioSession)navigator.audioSession.type="playback";}catch(e){}
   const ac=audio();
   try{const b=ac.createBuffer(1,1,22050),src=ac.createBufferSource();src.buffer=b;src.connect(ac.destination);src.start(0);}catch(e){}
   try{if(!unlockEl){unlockEl=new Audio("data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=");unlockEl.setAttribute("playsinline","");}unlockEl.volume=0.01;await unlockEl.play();}catch(e){}
-  try{await ac.resume();}catch(e){}return ac;}
+  try{await ac.resume();}catch(e){}unlocking=false;return ac;}
 ["pointerdown","touchend","click"].forEach(ev=>document.addEventListener(ev,()=>{if(!AC||AC.state!=="running")unlockAudio();},{passive:true}));
 function pluck(midi,when=0,vol=0.5,dur=1.6){
   const ac=audio(),t0=ac.currentTime+when,f=midiFreq(midi);
@@ -2092,7 +2092,7 @@ function renderStudio(){
     saveWork(w);renderStudio();toast(t("saved"));});
   $("#workExport").addEventListener("click",()=>{
     downloadText((w.title||"stringpath-work").replace(/[^\w\- ]/g,"")+".json",
-      JSON.stringify({app:"StringPath HK",version:"1.3.1",works:[w]},null,2));toast(t("saved"));});
+      JSON.stringify({app:"StringPath HK",version:"1.3.2",works:[w]},null,2));toast(t("saved"));});
   $("#workImportFile").addEventListener("change",async e=>{
     const f=e.target.files[0];if(!f)return;
     try{
@@ -2111,7 +2111,7 @@ function renderStudio(){
 window.__sp={loopPlayer,loopCfg,getState:()=>state};
 
 
-/* ===== v1.3.1 錄音慢速扒譜（練習頁） ===== */
+/* ===== v1.3.2 錄音慢速扒譜（練習頁） ===== */
 const rec={blob:null,url:null,name:"",buffer:null,duration:0,a:null,b:null,rate:1,
   notes:[],status:"",recording:false,mediaRecorder:null,stream:null,chunks:[],
   startTs:0,timer:null,metroOn:false,metroBpm:80,metroTimer:null,metroNext:0,saved:[],savedLoaded:false};
