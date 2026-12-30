@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e4f4a">
+<meta name="description" content="弦途 StringPath HK — 結他・Ukulele・Bass 學習 WebApp。課程、指板、和弦、調音、節拍與練習工具，資料只存裝置。">
+<title>弦途 StringPath HK｜結他・Ukulele・Bass 學習</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-mode="general" data-font="standard">
+<a class="skip" href="#main" data-i18n="skip">跳到主要內容</a>
+<header class="topbar">
+  <div class="brand">
+    <img src="icon.svg" alt="" width="40" height="40">
+    <div>
+      <strong data-i18n="appName">弦途 StringPath HK</strong>
+      <span data-i18n="tagline">結他・Ukulele・Bass 學習</span>
+    </div>
+  </div>
+  <div class="top-actions">
+    <label class="sr" for="langSel" data-i18n="language">語言</label>
+    <select id="langSel" aria-label="Language">
+      <option value="zh-Hant">繁體</option>
+      <option value="zh-Hans">简体</option>
+      <option value="en">English</option>
+    </select>
+    <button id="modeBtn" class="chip-btn" type="button"></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- TODAY -->
+  <section class="page active" id="page-today" aria-labelledby="todayH">
+    <div class="hero">
+      <p class="eyebrow" data-i18n="todayEyebrow">今日練習</p>
+      <h1 id="todayH" data-i18n="todayTitle">唔使練好耐，練得啱就得</h1>
+      <p class="hero-sub" data-i18n="todaySub">先調音，跟住做一個小目標。完成一小步，已經係進步。</p>
+      <div class="hero-stats" id="heroStats"></div>
+      <div class="inst-switch" id="instSwitch" role="group" aria-label="Instrument"></div>
+      <div class="hero-cta">
+        <button class="btn primary big" id="startTodayBtn" type="button" data-i18n="startToday">開始今日練習</button>
+        <button class="btn ghost big" id="diagBtn" type="button" data-i18n="diagnostic">程度診斷</button>
+      </div>
+    </div>
+
+    <div id="diagBox" class="card hidden" aria-live="polite"></div>
+
+    <h2 class="sec-title" data-i18n="todayPlan">今日計劃</h2>
+    <div class="grid cards" id="todayPlan"></div>
+
+    <h2 class="sec-title" data-i18n="quickTools">常用工具</h2>
+    <div class="grid cards" id="quickTools"></div>
+
+    <div class="card soft adv-only">
+      <h3 data-i18n="proCorner">專業角落</h3>
+      <p data-i18n="proCornerText">進階模式可以睇齊調式、延伸和弦、進行分析同全部參數。慢慢嚟，唔使一次過學晒。</p>
+      <button class="btn" type="button" data-goto="tools" data-tool="progression" data-i18n="openProgression">開和弦進行</button>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="page" id="page-courses" aria-labelledby="coursesH">
+    <h1 id="coursesH" class="page-title" data-i18n="courses">課程路線</h1>
+    <p class="lede" data-i18n="coursesLede">L0 至 L5，每級 6 課。唔識唔緊要，一課一小步；識嘅可以跳去啱自己嘅級別。</p>
+    <div class="level-tabs" id="levelTabs" role="tablist"></div>
+    <div id="lessonList" class="lesson-list"></div>
+    <article id="lessonDetail" class="card lesson-detail hidden" aria-live="polite"></article>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="page" id="page-tools" aria-labelledby="toolsH">
+    <h1 id="toolsH" class="page-title" data-i18n="tools">工具箱</h1>
+    <p class="lede" data-i18n="toolsLede">全部喺你部裝置入面運作，唔上傳任何錄音或資料。</p>
+    <div class="tool-tabs" id="toolTabs" role="tablist"></div>
+    <div id="toolPanels"></div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section class="page" id="page-practice" aria-labelledby="practiceH">
+    <h1 id="practiceH" class="page-title" data-i18n="practice">練習室</h1>
+    <p class="lede" data-i18n="practiceLede">短時間、專心練一個目標。攰就休息，唔扣星、唔排名。</p>
+    <div class="grid two">
+      <div class="card span2" id="loopCard"></div>
+      <div class="card span2" id="studioCard"></div>
+      <div class="card span2" id="recordCard"></div>
+      <div class="card" id="timerCard"></div>
+      <div class="card" id="changeCard"></div>
+      <div class="card" id="earCard"></div>
+      <div class="card" id="fretCard"></div>
+    </div>
+  </section>
+
+  <!-- ME -->
+  <section class="page" id="page-me" aria-labelledby="meH">
+    <h1 id="meH" class="page-title" data-i18n="me">我的弦途</h1>
+    <div class="grid two">
+      <div class="card" id="progressCard"></div>
+      <div class="card" id="settingsCard"></div>
+      <div class="card" id="installCard"></div>
+      <div class="card" id="dataCard"></div>
+    </div>
+    <div class="card soft">
+      <h3 data-i18n="privacyTitle">私隱與離線</h3>
+      <p data-i18n="privacyText">冇廣告、冇追蹤、唔使開戶口。進度同設定只存喺呢部裝置；咪高峰只喺本機分析音高，唔會上傳或錄低。首次開啟需要網絡載入，之後基本功能可離線使用。</p>
+      <p class="muted" data-i18n="versionText">版本 v1.3.0 · 商標未正式查冊</p>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav" aria-label="Main">
+  <button type="button" data-page="today" class="active"><span aria-hidden="true">☀</span><span data-i18n="navToday">今日</span></button>
+  <button type="button" data-page="courses"><span aria-hidden="true">♪</span><span data-i18n="navCourses">課程</span></button>
+  <button type="button" data-page="tools"><span aria-hidden="true">⚙</span><span data-i18n="navTools">工具</span></button>
+  <button type="button" data-page="practice"><span aria-hidden="true">▶</span><span data-i18n="navPractice">練習</span></button>
+  <button type="button" data-page="me"><span aria-hidden="true">★</span><span data-i18n="navMe">我的</span></button>
+</nav>
+
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
