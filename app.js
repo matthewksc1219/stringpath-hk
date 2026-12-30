@@ -144,7 +144,7 @@ courses:"課程路線",coursesLede:"L0 至 L5，每級 6 課。唔識唔緊要�
 tools:"工具箱",toolsLede:"全部喺你部裝置入面運作，唔上傳任何錄音或資料。",
 practice:"練習室",practiceLede:"短時間、專心練一個目標。攰就休息，唔扣星、唔排名。",
 me:"我的弦途",privacyTitle:"私隱與離線",
-privacyText:"冇廣告、冇追蹤、唔使開戶口。進度同設定只存喺呢部裝置；咪高峰只喺本機分析音高，唔會上傳或錄低。首次開啟需要網絡載入，之後基本功能可離線使用。",
+privacyText:"冇廣告、冇追蹤、唔使開戶口。進度、作品同你主動儲存嘅錄音只存喺呢部裝置，唔會上傳；調音同扒譜分析只喺本機進行。首次開啟需要網絡載入，之後基本功能可離線使用。",
 versionText:"版本 v1.2.0 商標未正式查冊",
 navToday:"今日",navCourses:"課程",navTools:"工具",navPractice:"練習",navMe:"我的",
 general:"一般模式",advanced:"進階模式",stars:"成就星",doneLessons:"完成課程",practiceMin:"練習分鐘",level:"建議級別",
@@ -181,7 +181,7 @@ courses:"课程路线",coursesLede:"L0 至 L5，每级 6 课。不懂不要紧�
 tools:"工具箱",toolsLede:"全部在你的装置内运作，不上传任何录音或资料。",
 practice:"练习室",practiceLede:"短时间、专心练一个目标。累了就休息，不扣星、不排名。",
 me:"我的弦途",privacyTitle:"隐私与离线",
-privacyText:"没有广告、没有追踪、不用开账户。进度和设定只存在这部装置；麦克风只在本机分析音高，不会上传或录下。首次开启需要网络载入，之后基本功能可离线使用。",
+privacyText:"没有广告、没有追踪、不用开账户。进度、作品和你主动储存的录音只存在这部装置，不会上传；调音和扒谱分析只在本机进行。首次开启需要网络载入，之后基本功能可离线使用。",
 versionText:"版本 v1.2.0 商标未正式查册",
 navToday:"今日",navCourses:"课程",navTools:"工具",navPractice:"练习",navMe:"我的",
 general:"一般模式",advanced:"进阶模式",stars:"成就星",doneLessons:"完成课程",practiceMin:"练习分钟",level:"建议级别",
@@ -218,7 +218,7 @@ courses:"Course path",coursesLede:"L0 to L5, six lessons each. One small step pe
 tools:"Toolbox",toolsLede:"Everything runs on your device. No recordings or data are uploaded.",
 practice:"Practice room",practiceLede:"Short, focused practice on one goal. Rest when tired — no lost stars, no rankings.",
 me:"My path",privacyTitle:"Privacy & offline",
-privacyText:"No ads, no tracking, no account. Progress and settings stay on this device; the microphone is analysed locally only and never uploaded or recorded. First launch needs network; basic features then work offline.",
+privacyText:"No ads, no tracking, no account. Progress, works and recordings you choose to save stay on this device and are never uploaded; tuning and transcription analysis run locally. First launch needs network; basic features then work offline.",
 versionText:"v1.2.0 trademark not formally searched",
 navToday:"Today",navCourses:"Courses",navTools:"Tools",navPractice:"Practice",navMe:"Me",
 general:"Simple mode",advanced:"Advanced mode",stars:"Stars",doneLessons:"Lessons done",practiceMin:"Practice minutes",level:"Suggested level",
@@ -318,8 +318,8 @@ playWork:"Play work",stopAll:"Stop",generalLoopHint:"Simple mode: pick a templat
 
 
 
-/* v1.3.2 新增三語標籤 */
-Object.assign(I18N["zh-Hant"],{versionText:"版本 v1.3.2 · 商標未正式查冊",
+/* v1.4.0 新增三語標籤 */
+Object.assign(I18N["zh-Hant"],{versionText:"版本 v1.4.0 · 商標未正式查冊",
 privacyText:"冇廣告、冇追蹤、唔使開戶口。進度、作品同你主動儲存嘅錄音只存喺呢部裝置，唔會上傳；調音同扒譜分析只喺本機進行。首次開啟需要網絡載入，之後基本功能可離線使用。",
 recTitle:"錄音慢速扒譜",recHint:"錄低自己彈，或者匯入自己嘅音檔，慢速重聽、A-B 循環段落。錄音只存喺呢部裝置，唔上傳。",
 recStart:"● 開始錄音",recStop:"■ 停止錄音",recImport:"匯入音檔",recDelete:"刪除呢段",
@@ -341,7 +341,7 @@ recSaveOk:"錄音已儲存喺裝置",recSaveFail:"儲存唔到：裝置空間可
 recLoad:"載入",recRemove:"刪除",recEmptyList:"未有已儲存錄音。",
 recMetro:"節拍器疊加",recConfidence:"信心",recStartSec:"開始",recDurSec:"長度",
 recLowConf:"信心低",recTooLong:"段落太長，只分析頭 120 秒。"});
-Object.assign(I18N["zh-Hans"],{versionText:"版本 v1.3.2 · 商标未正式查册",
+Object.assign(I18N["zh-Hans"],{versionText:"版本 v1.4.0 · 商标未正式查册",
 privacyText:"没有广告、没有追踪、不用开账户。进度、作品和你主动储存的录音只存在这部装置，不会上传；调音和扒谱分析只在本机进行。首次开启需要网络载入，之后基本功能可离线使用。",
 recTitle:"录音慢速扒谱",recHint:"录下自己弹，或者汇入自己的音档，慢速重听、A-B 循环段落。录音只存在这部装置，不上传。",
 recStart:"● 开始录音",recStop:"■ 停止录音",recImport:"汇入音档",recDelete:"删除这段",
@@ -363,7 +363,7 @@ recSaveOk:"录音已储存在装置",recSaveFail:"储存不到：装置空间可
 recLoad:"载入",recRemove:"删除",recEmptyList:"未有已储存录音。",
 recMetro:"节拍器叠加",recConfidence:"信心",recStartSec:"开始",recDurSec:"长度",
 recLowConf:"信心低",recTooLong:"段落太长，只分析头 120 秒。"});
-Object.assign(I18N.en,{versionText:"v1.3.2 · trademark not formally searched",
+Object.assign(I18N.en,{versionText:"v1.4.0 · trademark not formally searched",
 privacyText:"No ads, no tracking, no account. Progress, works and recordings you choose to save stay on this device and are never uploaded; tuning and transcription analysis run locally. First open needs network; basic features then work offline.",
 recTitle:"Record & slow-down transcription",recHint:"Record yourself or import your own audio file, then replay slowly with A-B looping. Recordings stay on this device only.",
 recStart:"● Start recording",recStop:"■ Stop recording",recImport:"Import audio",recDelete:"Delete this clip",
@@ -386,6 +386,10 @@ recLoad:"Load",recRemove:"Delete",recEmptyList:"No saved recordings yet.",
 recMetro:"Metronome overlay",recConfidence:"Confidence",recStartSec:"Start",recDurSec:"Length",
 recLowConf:"low confidence",recTooLong:"Section too long — analysing first 120 seconds only."});
 
+
+Object.assign(I18N["zh-Hant"],{todayGoal:"今日目標",planDone:"完成",groupSee:"睇清楚",groupHear:"聽準確",groupPlay:"彈得順",enStepsNote:"英文版提供目標同步驟摘要；詳細步驟暫以中文版為準。"});
+Object.assign(I18N["zh-Hans"],{todayGoal:"今日目标",planDone:"完成",groupSee:"看清楚",groupHear:"听准确",groupPlay:"弹得顺",enStepsNote:"英文版提供目标和步骤摘要；详细步骤暂以中文版为准。"});
+Object.assign(I18N.en,{todayGoal:"Today's goal",planDone:"Done",groupSee:"See it",groupHear:"Hear it",groupPlay:"Play it",enStepsNote:"English edition: goal and step summary below. Full detailed steps are currently in the Chinese edition."});
 /* ===== 課程資料（原創；標題/目標三語，步驟以繁中為主、簡中自動轉字、英文目標摘要） ===== */
 const LEVELS=[
  {id:"L0",zh:"L0 零基礎",hans:"L0 零基础",en:"L0 Absolute beginner"},
@@ -698,7 +702,7 @@ if(typeof module!=="undefined"&&module.exports){
 }
 
 
-/* ===== v1.3.2 錄音扒譜＋MIDI：純邏輯（可 Node 測試，唔掂 DOM） ===== */
+/* ===== v1.4.0 錄音扒譜＋MIDI：純邏輯（可 Node 測試，唔掂 DOM） ===== */
 /* FFT 自相關音高偵測：調音器同扒譜共用。回傳 {freq,confidence,rms} 或 null */
 function fftInPlace(re,im){
   const n=re.length;
@@ -1039,7 +1043,7 @@ const DIAG=[
 if(typeof document!=="undefined"){
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const DEFAULT_STATE={courseVersion:2,works:[],activeWorkId:null,settings:{lang:"zh-Hant",mode:"general",font:"standard",hc:false,reduceMotion:false,leftHand:false,instrument:"guitar"},
+const DEFAULT_STATE={courseVersion:2,todayChecks:{date:"",keys:[]},works:[],activeWorkId:null,settings:{lang:"zh-Hant",mode:"general",font:"standard",hc:false,reduceMotion:false,leftHand:false,instrument:"guitar"},
  progress:{guitar:{completed:[],stars:0,minutes:0,sessions:0,level:null},ukulele:{completed:[],stars:0,minutes:0,sessions:0,level:null},bass:{completed:[],stars:0,minutes:0,sessions:0,level:null}}};
 let state=loadState();
 function loadState(){
@@ -1048,7 +1052,7 @@ function loadState(){
     Object.assign(s.settings,p.settings||{});
     for(const k of Object.keys(s.progress))Object.assign(s.progress[k],(p.progress||{})[k]||{});
     s.works=Array.isArray(p.works)?p.works.map(validateWork).filter(Boolean):[];
-    s.activeWorkId=p.activeWorkId||null;
+    s.activeWorkId=p.activeWorkId||null;if(p.todayChecks&&Array.isArray(p.todayChecks.keys))s.todayChecks=p.todayChecks;
     if(p.courseVersion!==2)migrateLegacyProgress(s.progress);
     s.courseVersion=2;
     return s;}catch(e){return structuredClone(DEFAULT_STATE);}
@@ -1274,23 +1278,53 @@ function renderInstSwitch(){
 
 /* 今日 */
 function nextLesson(){const done=new Set(prog().completed);return LESSONS[inst().id].find((l,i)=>!done.has(i))||null;}
+function heroArtSVG(){
+  const id=inst().id,strings=id==="ukulele"?4:id==="bass"?4:6;
+  const body=id==="bass"?"#14756c":id==="ukulele"?"#e8a33d":"#b96a2c";
+  const neck=id==="bass"?150:id==="ukulele"?86:118, scale=id==="ukulele"?0.82:1;
+  let lines="";for(let i=0;i<strings;i++){const x=88+(i-(strings-1)/2)*7;lines+=`<line x1="${x}" y1="18" x2="${x}" y2="178" stroke="#fff3d6" stroke-width="${i===0?2.2:1.2}" opacity=".9"/>`;}
+  let frets="";for(let i=0;i<5;i++){const y=34+i*22;frets+=`<line x1="66" y1="${y}" x2="110" y2="${y}" stroke="#5b3a22" stroke-width="2" opacity=".55"/>`;}
+  return `<svg viewBox="0 0 176 196" role="img" aria-label="${esc(loc(inst()))}">
+    <circle cx="88" cy="96" r="78" fill="#f6dfba" opacity=".28"/>
+    <g transform="translate(88 98) scale(${scale}) rotate(-18) translate(-88 -98)">
+    <rect x="76" y="6" width="24" height="34" rx="9" fill="#5b3a22"/>
+    <rect x="72" y="34" width="32" height="${neck}" rx="6" fill="#7a4a26"/>
+    <path d="M88 104c-30-16-58 2-58 30 0 24 20 42 44 42 10 0 18-3 24-8 8 6 18 8 28 4 22-8 28-38 12-56-12-14-32-18-50-12z" fill="${body}"/>
+    <circle cx="88" cy="140" r="17" fill="#2b1a05"/><circle cx="88" cy="140" r="21" fill="none" stroke="#f6dfba" stroke-width="3"/>
+    ${frets}${lines}</g></svg>`;
+}
 function renderToday(){
-  const p=prog();
+  const p=prog(),total=LESSONS[inst().id].length,pct=total?Math.round(p.completed.length/total*100):0;
+  $("#heroArt").innerHTML=heroArtSVG();
   $("#heroStats").innerHTML=`
-    <div class="stat"><b>${p.stars} ★</b><span>${t("stars")}</span></div>
-    <div class="stat"><b>${p.completed.length}/${LESSONS[inst().id].length}</b><span>${t("doneLessons")}</span></div>
-    <div class="stat"><b>${p.minutes}</b><span>${t("practiceMin")}</span></div>
-    ${p.level?`<div class="stat"><b>${esc(p.level)}</b><span>${t("level")}</span></div>`:""}`;
+    <div class="progress-line"><div class="progress-bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><b>${pct}%</b></div>
+    <p class="stat-line"><span>★ ${p.stars} ${t("stars")}</span><span>${p.completed.length}/${total} ${t("doneLessons")}</span><span>${p.minutes} ${t("practiceMin")}</span>${p.level?`<span>${esc(p.level)}</span>`:""}</p>`;
   const nl=nextLesson();
+  const today=new Date().toISOString().slice(0,10);
+  if(state.todayChecks.date!==today)state.todayChecks={date:today,keys:[]};
   const cards=[
-    {h:t("planTune"),d:t("planTuneD"),act:`data-goto="tools" data-tool="tuner"`},
-    {h:t("planLesson"),d:nl?loc(nl):t("todayDone"),act:`data-goto="courses"`},
-    {h:t("planChange"),d:t("planChangeD"),act:`data-goto="practice"`}
+    {k:"tune",h:t("planTune"),d:t("planTuneD"),act:`data-goto="tools" data-tool="tuner"`},
+    {k:"lesson",h:t("planLesson"),d:nl?loc(nl):t("todayDone"),act:`data-goto="courses"`},
+    {k:"ear",h:t("planEar"),d:t("planEarD"),act:`data-goto="practice"`},
+    {k:"change",h:t("planChange"),d:t("planChangeD"),act:`data-goto="practice"`}
   ];
-  if(state.settings.mode==="advanced")cards.push({h:t("planEar"),d:t("planEarD"),act:`data-goto="practice"`});
-  $("#todayPlan").innerHTML=cards.map(c=>`<div class="card"><h3>${esc(c.h)}</h3><p>${esc(c.d)}</p><button class="btn" type="button" ${c.act}>${t("open")}</button></div>`).join("");
-  const tools=toolDefs().filter(x=>state.settings.mode==="advanced"||x.core);
-  $("#quickTools").innerHTML=tools.map(x=>`<div class="card"><h3>${esc(t(x.label))}</h3><p>${esc(x.desc[lang()]||x.desc["zh-Hant"])}</p><button class="btn" type="button" data-goto="${x.page||"tools"}" ${x.page?"":`data-tool="${x.id}"`}>${t("open")}</button></div>`).join("");
+  $("#todayPlan").innerHTML=cards.map((c,i)=>{const done=state.todayChecks.keys.includes(c.k);return `
+    <div class="plan-row ${done?"done":""}">
+      <button class="plan-check" type="button" data-plancheck="${c.k}" aria-pressed="${done}" aria-label="${esc(c.h)} ${t("planDone")}">${done?"✓":i+1}</button>
+      <button class="plan-main" type="button" ${c.act}><strong>${esc(c.h)}</strong><span>${esc(c.d)}</span></button>
+      <span class="plan-arrow" aria-hidden="true">›</span>
+    </div>`;}).join("");
+  $$("#todayPlan [data-plancheck]").forEach(b=>b.addEventListener("click",()=>{
+    const k=b.dataset.plancheck,keys=state.todayChecks.keys,i=keys.indexOf(k);
+    if(i>=0)keys.splice(i,1);else keys.push(k);save();renderToday();
+  }));
+  const icons={tuner:"◎",metronome:"♩",fretboard:"▦",chords:"♫",identify:"?",circle:"◐",progression:"→",loop:"↻",studio:"✎"};
+  const order=["tuner","metronome","fretboard","chords","identify","circle","progression","loop","studio"];
+  const tools=order.map(id=>toolDefs().find(x=>x.id===id)).filter(Boolean);
+  $("#quickTools").innerHTML=tools.map(x=>`
+    <button class="quick-tile" type="button" data-goto="${x.page||"tools"}" ${x.page?"":`data-tool="${x.id}"`}>
+      <span class="quick-icon" aria-hidden="true">${icons[x.id]||"♪"}</span><span>${esc(t(x.label))}</span>
+    </button>`).join("");
 }
 $("#startTodayBtn").addEventListener("click",()=>{gotoPage("tools");selectTool("tuner");});
 /* 診斷 */
@@ -1321,7 +1355,9 @@ function lessonText(s){return lang()==="zh-Hans"?toHans(s):s;}
 function renderCourses(){
   const tabs=LEVELS;
   if(!tabs.some(x=>x.id===currentLevel))currentLevel=tabs[0].id;
-  $("#levelTabs").innerHTML=tabs.map(x=>`<button type="button" role="tab" data-level="${x.id}" class="${x.id===currentLevel?"active":""}" aria-selected="${x.id===currentLevel}">${esc(loc(x))}</button>`).join("");
+  const doneAll=new Set(prog().completed);
+  $("#levelTabs").innerHTML=tabs.map(x=>{const idx=LESSONS[inst().id].map((l,i)=>({l,i})).filter(y=>y.l.level===x.id);const dn=idx.filter(y=>doneAll.has(y.i)).length;
+    return `<button type="button" role="tab" data-level="${x.id}" class="${x.id===currentLevel?"active":""} ${dn===idx.length&&idx.length?"complete":""}" aria-selected="${x.id===currentLevel}"><span class="node">${dn===idx.length&&idx.length?"✓":x.id}</span><span class="node-label">${esc(loc(x).replace(/^L\d\s*/,""))}</span><small>${dn}/${idx.length}</small></button>`;}).join("");
   $$("#levelTabs button").forEach(b=>b.addEventListener("click",()=>{currentLevel=b.dataset.level;currentLesson=null;renderCourses();}));
   const done=new Set(prog().completed);
   const items=LESSONS[inst().id].map((l,i)=>({l,i})).filter(x=>x.l.level===currentLevel);
@@ -1339,13 +1375,16 @@ function renderLessonDetail(){
   if(currentLesson===null||!LESSONS[inst().id][currentLesson]){box.classList.add("hidden");box.innerHTML="";return;}
   const l=LESSONS[inst().id][currentLesson],done=prog().completed.includes(currentLesson);
   box.classList.remove("hidden");
+  const en=lang()==="en";
+  const stepsHtml=en?`<ol><li>Goal: ${esc(l.goalEn)}</li><li>Work slowly, one small step at a time; accuracy before speed.</li><li>Repeat the practice below until it feels steady, then mark the lesson done.</li></ol><p class="muted">${t("enStepsNote")}</p>`
+    :`<ol>${l.steps.map(s=>`<li>${esc(lessonText(s))}</li>`).join("")}</ol>`;
   box.innerHTML=`<h2>${esc(lessonTitle(l))}</h2>
     <p><strong>${t("goal")}：</strong>${esc(lessonGoal(l))}</p>
-    <h3>${t("steps")}</h3><ol>${l.steps.map(s=>`<li>${esc(lessonText(s))}</li>`).join("")}</ol>
-    <p><strong>${t("practiceTask")}：</strong>${esc(lessonText(l.practice))}</p>
+    <h3>${t("steps")}</h3>${stepsHtml}
+    ${en?`<p><strong>${t("practiceTask")}：</strong>Short, focused practice on the goal above. Rest if your hands hurt.</p><p><strong>${t("mistake")}：</strong>Rushing. Slow down until every note is clean.</p><p><strong>${t("doneStandard")}：</strong>You can do it slowly and steadily once through.</p>`
+    :`<p><strong>${t("practiceTask")}：</strong>${esc(lessonText(l.practice))}</p>
     <p><strong>${t("mistake")}：</strong>${esc(lessonText(l.mistake))}</p>
-    <p><strong>${t("doneStandard")}：</strong>${esc(lessonText(l.done))}</p>
-    ${lang()==="en"?'<p class="muted">Detailed steps are in Chinese in this prototype; the goal above is in English.</p>':""}
+    <p><strong>${t("doneStandard")}：</strong>${esc(lessonText(l.done))}</p>`}
     <div class="controls">
       <button class="btn primary" type="button" id="lessonDoneBtn">${done?t("undoDone"):t("markDone")+" ★"}</button>
       <button class="btn" type="button" id="lessonReadBtn">${t("readAloud")}</button>
@@ -1362,7 +1401,7 @@ let reading=false;
 function readAloud(l){
   if(!("speechSynthesis" in window)){toast(t("micUnsupported"));return;}
   if(reading){speechSynthesis.cancel();reading=false;return;}
-  const text=[lessonTitle(l),lessonGoal(l),...l.steps,l.practice].join("。");
+  const text=lang()==="en"?[lessonTitle(l),l.goalEn,"Work slowly, one small step at a time."].join(". "):[lessonTitle(l),lessonGoal(l),...l.steps,l.practice].join("。");
   const sentences=text.split(/(?<=[。！？.!?])\s*/).filter(Boolean);
   const speak=()=>{
     const voices=speechSynthesis.getVoices();
@@ -1398,7 +1437,10 @@ function tuningOptions(){return inst().tunings.map(k=>`<option value="${k}" ${k=
 function renderTools(){
   const defs=toolDefs().filter(x=>!x.page&&(state.settings.mode==="advanced"||x.core));
   if(!defs.some(x=>x.id===currentTool))currentTool="fretboard";
-  $("#toolTabs").innerHTML=defs.map(x=>`<button type="button" role="tab" data-tool="${x.id}" class="${x.id===currentTool?"active":""}" aria-selected="${x.id===currentTool}">${esc(t(x.label))}</button>`).join("");
+  const icons={fretboard:"▦",chords:"♫",identify:"?",circle:"◐",progression:"→",tuner:"◎",metronome:"♩"};
+  const groups={fretboard:"groupSee",chords:"groupSee",identify:"groupSee",circle:"groupSee",progression:"groupPlay",tuner:"groupHear",metronome:"groupHear"};
+  $("#toolGroup").textContent=t(groups[currentTool]||"groupSee")+" · "+t((defs.find(x=>x.id===currentTool)||defs[0]).label);
+  $("#toolTabs").innerHTML=defs.map(x=>`<button type="button" role="tab" data-tool="${x.id}" class="${x.id===currentTool?"active":""}" aria-selected="${x.id===currentTool}"><span aria-hidden="true">${icons[x.id]||"♪"}</span> ${esc(t(x.label))}</button>`).join("");
   $$("#toolTabs button").forEach(b=>b.addEventListener("click",()=>selectTool(b.dataset.tool)));
   ({fretboard:renderFretboard,chords:renderChords,identify:renderIdentify,circle:renderCircle,
     progression:renderProgression,tuner:renderTuner,metronome:renderMetronome})[currentTool]();
@@ -2092,7 +2134,7 @@ function renderStudio(){
     saveWork(w);renderStudio();toast(t("saved"));});
   $("#workExport").addEventListener("click",()=>{
     downloadText((w.title||"stringpath-work").replace(/[^\w\- ]/g,"")+".json",
-      JSON.stringify({app:"StringPath HK",version:"1.3.2",works:[w]},null,2));toast(t("saved"));});
+      JSON.stringify({app:"StringPath HK",version:"1.4.0",works:[w]},null,2));toast(t("saved"));});
   $("#workImportFile").addEventListener("change",async e=>{
     const f=e.target.files[0];if(!f)return;
     try{
@@ -2111,7 +2153,7 @@ function renderStudio(){
 window.__sp={loopPlayer,loopCfg,getState:()=>state};
 
 
-/* ===== v1.3.2 錄音慢速扒譜（練習頁） ===== */
+/* ===== v1.4.0 錄音慢速扒譜（練習頁） ===== */
 const rec={blob:null,url:null,name:"",buffer:null,duration:0,a:null,b:null,rate:1,
   notes:[],status:"",recording:false,mediaRecorder:null,stream:null,chunks:[],
   startTs:0,timer:null,metroOn:false,metroBpm:80,metroTimer:null,metroNext:0,saved:[],savedLoaded:false};
@@ -2515,7 +2557,7 @@ function renderMe(){
       const s=structuredClone(DEFAULT_STATE);Object.assign(s.settings,p.settings);
       for(const k of Object.keys(s.progress))Object.assign(s.progress[k],p.progress[k]||{});
       s.works=Array.isArray(p.works)?p.works.map(validateWork).filter(Boolean):[];
-      s.activeWorkId=p.activeWorkId||null;
+      s.activeWorkId=p.activeWorkId||null;if(p.todayChecks&&Array.isArray(p.todayChecks.keys))s.todayChecks=p.todayChecks;
       if(p.courseVersion!==2)migrateLegacyProgress(s.progress);
       s.courseVersion=2;
       state=s;currentLevel=prog().level&&/^L[0-5]$/.test(prog().level)?prog().level:"L0";save();applySettings();toast(t("importOk"));

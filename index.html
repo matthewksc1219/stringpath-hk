@@ -36,9 +36,14 @@
   <!-- TODAY -->
   <section class="page active" id="page-today" aria-labelledby="todayH">
     <div class="hero">
-      <p class="eyebrow" data-i18n="todayEyebrow">今日練習</p>
-      <h1 id="todayH" data-i18n="todayTitle">唔使練好耐，練得啱就得</h1>
-      <p class="hero-sub" data-i18n="todaySub">先調音，跟住做一個小目標。完成一小步，已經係進步。</p>
+      <div class="hero-top">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="todayEyebrow">今日練習</p>
+          <h1 id="todayH" data-i18n="todayTitle">唔使練好耐，練得啱就得</h1>
+          <p class="hero-sub" data-i18n="todaySub">先調音，跟住做一個小目標。完成一小步，已經係進步。</p>
+        </div>
+        <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+      </div>
       <div class="hero-stats" id="heroStats"></div>
       <div class="inst-switch" id="instSwitch" role="group" aria-label="Instrument"></div>
       <div class="hero-cta">
@@ -50,10 +55,10 @@
     <div id="diagBox" class="card hidden" aria-live="polite"></div>
 
     <h2 class="sec-title" data-i18n="todayPlan">今日計劃</h2>
-    <div class="grid cards" id="todayPlan"></div>
+    <div class="plan-list" id="todayPlan"></div>
 
     <h2 class="sec-title" data-i18n="quickTools">常用工具</h2>
-    <div class="grid cards" id="quickTools"></div>
+    <div class="quick-grid" id="quickTools"></div>
 
     <div class="card soft adv-only">
       <h3 data-i18n="proCorner">專業角落</h3>
@@ -75,6 +80,7 @@
   <section class="page" id="page-tools" aria-labelledby="toolsH">
     <h1 id="toolsH" class="page-title" data-i18n="tools">工具箱</h1>
     <p class="lede" data-i18n="toolsLede">全部喺你部裝置入面運作，唔上傳任何錄音或資料。</p>
+    <p class="tool-group" id="toolGroup"></p>
     <div class="tool-tabs" id="toolTabs" role="tablist"></div>
     <div id="toolPanels"></div>
   </section>
@@ -105,8 +111,8 @@
     </div>
     <div class="card soft">
       <h3 data-i18n="privacyTitle">私隱與離線</h3>
-      <p data-i18n="privacyText">冇廣告、冇追蹤、唔使開戶口。進度同設定只存喺呢部裝置；咪高峰只喺本機分析音高，唔會上傳或錄低。首次開啟需要網絡載入，之後基本功能可離線使用。</p>
-      <p class="muted" data-i18n="versionText">版本 v1.3.2 · 商標未正式查冊</p>
+      <p data-i18n="privacyText">冇廣告、冇追蹤、唔使開戶口。進度、作品同你主動儲存嘅錄音只存喺呢部裝置，唔會上傳；調音同扒譜分析只喺本機進行。首次開啟需要網絡載入，之後基本功能可離線使用。</p>
+      <p class="muted" data-i18n="versionText">版本 v1.4.0 · 商標未正式查冊</p>
     </div>
   </section>
 </main>

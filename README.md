@@ -1,6 +1,6 @@
 # 弦途 StringPath HK
 
-結他・Ukulele・Bass 學習 WebApp（v1.3.2，商標未正式查冊）。
+結他・Ukulele・Bass 學習 WebApp（v1.4.0，商標未正式查冊）。
 
 **公開站：https://matthewksc1219.github.io/stringpath-hk/**（手機可加主畫面全屏使用）
 
@@ -8,7 +8,7 @@
 三種樂器共用同一個音樂引擎，進度分樂器保存。免費、冇廣告、冇追蹤、唔使開戶口，
 資料只存裝置；咪高峰只喺本機分析；錄音只會喺你主動儲存時存入裝置（IndexedDB），唔上傳。
 
-## 現行範圍（v1.3.2，快狠準）
+## 現行範圍（v1.4.0，快狠準）
 
 - **結他**：L0–L5 共 36 課（每級 6 課）＋全部工具。
 - **Ukulele**：L0–L5 共 36 課（每級 6 課）＋ GCEA（re-entrant）／低音 G／D 調 ADF#B
